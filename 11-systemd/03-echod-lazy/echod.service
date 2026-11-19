@@ -1,0 +1,11 @@
+[Unit]
+Description=Echo Service
+Requires=echod.socket
+
+[Service]
+ExecStart=/home/isel/ais-2627-1-leic51n/11-systemd/03-echod-lazy/echod
+Restart=always
+
+[Install]
+Also=echod.socket
+

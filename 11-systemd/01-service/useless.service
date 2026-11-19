@@ -1,0 +1,9 @@
+[Unit]
+Description=A useless service, for demo purposes.
+
+[Service]
+ExecStart=/home/isel/ais-2627-1-leic51n/11-systemd/01-service/useless.sh
+Restart=always
+User=isel
+Group=isel
+
